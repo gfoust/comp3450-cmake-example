@@ -5,7 +5,7 @@
 
 int main() {
 
-  geometry::Point p, q;
+  geom::Point p, q;
 
   std::cin >> p.x >> p.y;
   std::cin >> q.x >> q.y;

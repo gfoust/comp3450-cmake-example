@@ -4,7 +4,7 @@
 #include <sstream>
 #include "point.hpp"
 
-using geometry::Point;
+using geom::Point;
 
 
 TEST(Point, Midpoint) {

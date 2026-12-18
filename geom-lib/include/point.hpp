@@ -2,7 +2,7 @@
 
 #include <ostream>
 
-namespace geometry {
+namespace geom {
 
   struct Point {
     double x, y;

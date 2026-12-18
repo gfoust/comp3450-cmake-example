@@ -2,7 +2,7 @@
 
 #include "point.hpp"
 
-namespace geometry {
+namespace geom {
 
   Point midpoint(Point p, Point q) {
     return {

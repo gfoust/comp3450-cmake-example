@@ -20,12 +20,16 @@ endif()
 project("Points")
 
 
+# Enable testing for this project
+enable_testing()
+
+
 # Set the default version of C++ for *all* targets.
 # Individual targets can override if desired.
 set(CMAKE_CXX_STANDARD 20)
 
 
 # Add subdirectories of the different targets
-add_subdirectory("lib_geometry")
-add_subdirectory("midpoint")
-add_subdirectory("test_geometry")
+add_subdirectory("geom-lib")
+add_subdirectory("geom-app")
+add_subdirectory("geom-test")
